@@ -21,9 +21,9 @@ Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, chec
 
 These are in my portfolio, not in a public repo.
 
-- **Soccer rebounder (SOLIDWORKS, SimScale):** measured the rebounder we manufacture and rebuilt it as an 11-body assembly with dimensioned drawings. Static FEA gave 0.878 mm deflection against a 1.63 mm hand estimate. Peak stresses are mesh-sensitive, so I don't quote them as design stresses.
-- **Robotic golf swing test rig (SIUE capstone, team of four):** I did the CAD and structural analysis in Autodesk Inventor and programmed the Arduino/C++ stepper state machine. Three prototypes raised the reported distance from 20 to 75 yd. The distances came from different setups, and trigger positioning is open-loop.
-- **Aluminum stage truss (SIUE research):** recreated the CAD of a 520 mm 6061-T6 truss and checked the FEA by hand. My calculations of 40.7-42.5 MPa matched the 42.0 MPa FEA chord stress. The 100.6 MPa joint peak is mesh-dependent, and there is no load rating.
+- **Soccer rebounder (SOLIDWORKS, SimScale):** measured the rebounder we manufacture and rebuilt it as an 11-body assembly with dimensioned drawings. Static FEA gave 0.878 mm deflection (computed) against a 1.63 mm hand estimate. Peak stresses are mesh-sensitive, so I don't quote them as design stresses.
+- **Robotic golf swing test rig (SIUE capstone, team of four):** I did the CAD and structural analysis in Autodesk Inventor and programmed the Arduino/C++ stepper state machine. Three prototypes raised the reported distance from 20 to 75 yd (18 to 69 m). The distances came from different setups, so they are not a like-for-like gain, and trigger positioning is open-loop.
+- **Aluminum stage truss (SIUE research):** recreated the CAD of a 520 mm 6061-T6 truss and checked the FEA by hand. My hand calculations of 40.7-42.5 MPa matched the 42.0 MPa FEA chord stress (both computed). The 100.6 MPa joint peak is mesh-dependent, and there is no load rating.
 
 ## Code on GitHub
 
@@ -50,7 +50,7 @@ These are in my portfolio, not in a public repo.
 
 Status and test counts as of 2026-12-07; each repo's README is the source.
 
-### Side studies
+### Side studies (AI tooling, not engineering work)
 
 - **[Plan Challenge](https://github.com/AndresDelascio/llm-plan-challenge)**: does a second AI reviewer improve a plan before anything is built? Codex against Claude on 12 test plans, graded blind by an AI. Both found every planted blocker, so the test could not separate them. Small and informal.
 - **[Claude Context Budget](https://github.com/AndresDelascio/claude-context-budget)**: where my Claude Code usage went, from my own logs (39,275 API calls in 90 sessions). Costs are computed from measured tokens, not a bill.
