@@ -1,10 +1,21 @@
 # Andres Delascio
 
-Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, check the analysis with FEA and hand calculations, then build and test it.
+Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, check the analysis with FEA and hand calculations, then build and test it. Looking for a first full-time role in the Greater Toronto Area.
 
-I finished a B.S. in Mechanical Engineering (math minor) at Southern Illinois University Edwardsville in December 2023, where I also played NCAA Division I soccer. I'm looking for a first full-time role in the Greater Toronto Area in mechanical design and drafting, robotics and mechatronics, Python and computer vision, or automation and test.
+**Start here:**
 
-**How I work:** I set the requirements, the test plan and the acceptance checks, and every change is tested before it goes in. Each project says what was measured, what was computed and what is only estimated.
+| [Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | [Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer) |
+|---|---|---|
+| [<img src="assets/shot-tracker-kick.jpg" width="260" alt="Video frame of a real kick with the tracked ball path drawn in red and the detected finish circled at the goal">](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | [<img src="assets/solar-E-001-single-line.png" width="260" alt="Sheet E-001, single-line diagram of a 20 MWac solar plant with a 10 MW / 40 MWh battery, load flow in blue and fault current in red">](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [<img src="assets/breathing-session-window.svg" width="260" alt="Heart rate rising in each guided inhale and falling in each exhale, above the belly movement following the guide, over 60 seconds of a real session">](https://github.com/AndresDelascio/breathing-biofeedback-trainer) |
+| *One real kick, tracked automatically and not corrected by hand.* | *E-001 single-line diagram (AutoCAD). Concept only, not for construction.* | *60 s of one real session on myself (measured, one person).* |
+
+**Background:** Bachelor of Science in Mechanical Engineering (math minor), Southern Illinois University Edwardsville, December 2023, where I also played NCAA Division I soccer. Target roles: mechanical design and drafting, robotics and mechatronics, Python and computer vision, or automation and test.
+
+**How I work:**
+
+- I set the requirements, the test plan and the acceptance checks first.
+- Every change is tested before it goes in.
+- Each project says what was measured, what was computed and what is only estimated; the counts and limits are in each repo's README.
 
 ## Mechanical work
 
