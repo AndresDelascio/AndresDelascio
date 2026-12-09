@@ -38,7 +38,7 @@ These are in my portfolio, not in a public repo.
   - *Result:* on 369 hand-labelled kicks it finds 367 and calls 338 outcomes exactly right (92%) after one setup click.
   - *Limit:* 27 of the 29 videos were used in tuning, so this is not independent accuracy; on the two videos kept out of tuning it found 25 of 25 kicks and called 22 outcomes right, a small sample. Speed has no radar check.
   - 953 automated tests; five other coaches use it. The repo is a write-up; the source is private.
-- **[Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design)** (Python, pvlib; AutoCAD, Civil 3D and PVsyst on trial licences): sizing, three A1 sheets (site plan and lidar-based grading plan in Civil 3D, single-line diagram in AutoCAD), load flow and short circuit by hand, and an energy model.
+- **[Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design)** (Python, pvlib; AutoCAD, Civil 3D and PVsyst on trial licences): sizing, three A1 sheets (site plan and lidar-based grading plan in Civil 3D, single-line diagram in AutoCAD), load flow and short circuit by hand, an energy model, and seven Blender renders built from the design data. 12 automated tests run on every push.
   - *Result:* 42,773 MWh/yr is modelled; the same plant rebuilt in PVsyst gives 1.3% to 5.9% less.
   - *Limit:* a personal study nobody else has reviewed; concept only, not a buildable design.
 - **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Firmware flashed to the ESP32; the ESP32 and both sensors are wired on a breadboard. 63 automated tests pass.
@@ -48,7 +48,7 @@ These are in my portfolio, not in a public repo.
   - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator.
   - *Limit:* firmware edits made after that run have not been re-tested. No hardware is built yet, so every number is simulated or calculated, not measured.
 
-Status and test counts as of 2026-12-07; each repo's README is the source.
+Status and test counts as of 2026-12-09; each repo's README is the source.
 
 ### Side studies (AI tooling, not engineering work)
 
