@@ -6,7 +6,7 @@ Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, chec
 
 | [Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | [Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer) |
 |---|---|---|
-| [<img src="assets/shot-tracker-kick.jpg" width="260" alt="Video frame of a real kick with the tracked ball path drawn in red and the detected finish circled at the goal">](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | [<img src="assets/solar-E-001-single-line.png" width="260" alt="Sheet E-001, single-line diagram of a 20 MWac solar plant with a 10 MW / 40 MWh battery, load flow in blue and fault current in red">](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [<img src="assets/breathing-session-window.svg" width="260" alt="Heart rate rising in each guided inhale and falling in each exhale, above the belly movement following the guide, over 60 seconds of a real session">](https://github.com/AndresDelascio/breathing-biofeedback-trainer) |
+| [<img src="assets/shot-tracker-kick.jpg" width="260" alt="Video frame of a real kick with the tracked ball path drawn in red and the detected finish circled at the goal">](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | [<img src="assets/solar-E-001-single-line.png" width="260" alt="Sheet E-001, single-line diagram of a 20 MWac solar plant with a 10 MW / 40 MWh battery, load flow in blue and fault current in red">](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [<img src="assets/breathing-session-window.svg" width="260" alt="Heart rate rising in most guided inhales and falling in the exhales, above the belly movement following the guide, over 60 seconds of a real session">](https://github.com/AndresDelascio/breathing-biofeedback-trainer) |
 | *One real kick, tracked automatically and not corrected by hand.* | *E-001 single-line diagram (AutoCAD). Concept only, not for construction.* | *60 s of one real session on myself (measured, one person).* |
 
 **Background:** Bachelor of Science in Mechanical Engineering (math minor), Southern Illinois University Edwardsville, December 2023, where I also played NCAA Division I soccer. Target roles: mechanical design and drafting, robotics and mechatronics, Python and computer vision, or automation and test.
@@ -31,7 +31,7 @@ These are in my portfolio, not in a public repo.
 |---|---|---|---|
 | [Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | Shot analysis from one phone video (Python, OpenCV) | Measured against 369 hand-labelled kicks | Working app; source private, repo is a write-up |
 | [Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design) | 20 MWac solar + 10 MW / 40 MWh battery package | Modelled and hand-calculated | Concept only, not reviewed by anyone else |
-| [Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer) | Breathing pacer with heart-rate feedback (ESP32, Python) | Measured in one session on myself | Breadboard prototype |
+| [Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer) | Breathing pacer with heart-rate feedback (ESP32, Python) | Measured on myself, three breathing methods | Breadboard prototype |
 | [Reaction Pods](https://github.com/AndresDelascio/reaction-pods) | Sprint-timing and reaction-drill pods (ESP32-C3) | Simulated and calculated | Simulation only, no hardware built |
 
 - **[Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase)** (Python, OpenCV): desktop app that reports the outcome, placement and speed of every shot from one phone video.
@@ -41,14 +41,14 @@ These are in my portfolio, not in a public repo.
 - **[Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design)** (Python, pvlib; AutoCAD, Civil 3D and PVsyst on trial licences): sizing, three A1 sheets (site plan and lidar-based grading plan in Civil 3D, single-line diagram in AutoCAD), load flow and short circuit by hand, an energy model, and seven Blender renders built from the design data. 12 automated tests run on every push.
   - *Result:* 42,773 MWh/yr is modelled; the same plant rebuilt in PVsyst gives 1.3% to 5.9% less.
   - *Limit:* a personal study nobody else has reviewed; concept only, not a buildable design.
-- **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Firmware flashed to the ESP32; the ESP32 and both sensors are wired on a breadboard. 63 automated tests pass.
-  - *Result:* in one 5-minute session on myself, the measured breathing rate held a median of 6.0 breaths/min against the 6.0/min guide.
-  - *Limit:* one session, one person. The pulse signal is noisy (45% of detected beats rejected), and the heart-rate swing has not been checked against a chest strap or ECG. Not a medical device.
+- **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Firmware flashed to the ESP32; the ESP32 and both sensors are wired on a breadboard. 64 automated tests pass.
+  - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. Replacing the library beat detector with my own in the firmware cut rejected beats from 45% to 6%. Cyclic sighing and power breathing were also recorded, one session each.
+  - *Limit:* one person, one session per method. The belt rate has not been checked against manual counts, and the heart-rate swing not against a chest strap or ECG. Not a medical device.
 - **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): two battery-powered pods to time a soccer sprint and run reaction drills.
   - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator.
   - *Limit:* firmware edits made after that run have not been re-tested. No hardware is built yet, so every number is simulated or calculated, not measured.
 
-Status and test counts as of 2026-12-09; each repo's README is the source.
+Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10); each repo's README is the source.
 
 ### Side studies (AI tooling, not engineering work)
 
