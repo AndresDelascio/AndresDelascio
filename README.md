@@ -32,7 +32,7 @@ These are in my portfolio, not in a public repo.
 | [Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) | Shot analysis from one phone video (Python, OpenCV) | Measured against 369 hand-labelled kicks | Working app; source private, repo is a write-up |
 | [Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design) | 20 MWac solar + 10 MW / 40 MWh battery package | Modelled and hand-calculated | Concept only, not reviewed by anyone else |
 | [Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer) | Breathing pacer with heart-rate feedback (ESP32, Python) | Measured on myself, three breathing methods | Breadboard prototype |
-| [Reaction Pods](https://github.com/AndresDelascio/reaction-pods) | Sprint-timing and reaction-drill pods (ESP32-C3) | Simulated and calculated | Simulation only, no hardware built |
+| [Reaction Pods](https://github.com/AndresDelascio/reaction-pods) | Sprint-timing and reaction-drill pods (ESP32-C3) | Simulated and calculated; lights tested on real hardware | First hardware test run; pods not built |
 
 - **[Soccer Shot Tracker](https://github.com/AndresDelascio/soccer-shot-tracker-showcase)** (Python, OpenCV): desktop app that reports the outcome, placement and speed of every shot from one phone video.
   - *Result:* on 369 hand-labelled kicks it finds 367 and calls 338 outcomes exactly right (92%) after one setup click.
@@ -45,10 +45,10 @@ These are in my portfolio, not in a public repo.
   - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. Replacing the library beat detector with my own in the firmware cut rejected beats from 45% to 6%. Cyclic sighing and power breathing were also recorded, one session each.
   - *Limit:* one person, one session per method. The belt rate has not been checked against manual counts, and the heart-rate swing not against a chest strap or ECG. Not a medical device.
 - **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): two battery-powered pods to time a soccer sprint and run reaction drills.
-  - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator.
-  - *Limit:* firmware edits made after that run have not been re-tested. No hardware is built yet, so every number is simulated or calculated, not measured.
+  - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator. First hardware test (2026-12-11): an 8×8 LED panel ran the colour and arrow drills on an ESP32 dev board.
+  - *Limit:* firmware edits made after the simulator run have not been re-tested. The hardware test covers the lights only: no beam, no sensors, no timing. The two pods are not built yet, so every timing number is simulated or calculated, not measured.
 
-Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10); each repo's README is the source.
+Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10; Reaction Pods: 2026-12-14); each repo's README is the source.
 
 ### Side studies (AI tooling, not engineering work)
 
