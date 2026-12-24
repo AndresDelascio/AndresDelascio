@@ -9,26 +9,25 @@ Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, chec
 | [<img src="assets/breathing-session-window.svg" width="260" alt="Heart rate rising in most guided inhales and falling in the exhales, above the belly movement following the guide, over 60 seconds of a real session">](https://github.com/AndresDelascio/breathing-biofeedback-trainer) | [<img src="assets/solar-E-001-single-line.png" width="260" alt="Sheet E-001, single-line diagram of a 20 MWac solar plant with a 10 MW / 40 MWh battery, load flow in blue and fault current in red">](https://github.com/AndresDelascio/solar-bess-conceptual-design) | [<img src="assets/shot-tracker-kick.jpg" width="260" alt="Video frame of a real kick with the tracked ball path drawn in red and the detected finish circled at the goal">](https://github.com/AndresDelascio/soccer-shot-tracker-showcase) |
 | *60 s of one real session on myself (measured, one person).* | *E-001 single-line diagram (AutoCAD). Concept only, not for construction.* | *One real kick, tracked automatically and not corrected by hand.* |
 
-**Background:** Bachelor of Science in Mechanical Engineering (math minor), Southern Illinois University Edwardsville, December 2023, where I also played NCAA Division I soccer. Target roles: mechanical design and drafting, robotics and mechatronics, Python and computer vision, or automation and test.
+**Background:** Bachelor of Science in Mechanical Engineering (math minor), Southern Illinois University Edwardsville, December 2023, where I also played NCAA Division I soccer. Target roles: mechanical design, manufacturing, automation and robotics, test, or technician work.
 
 **How I work:**
 
 - I set the requirements, the test plan and the acceptance checks first.
-- Each README says what was tested and what was not.
-- Each project says what was measured, what was computed and what is only estimated; the counts and limits are in each repo's README.
+- Each repo's README says what was measured, computed or only estimated, and what was not tested.
 
 ## Mechanical work
 
 These are in my portfolio, not in a public repo.
 
 - **Soccer rebounder (SOLIDWORKS, SimScale):** measured the rebounder we manufacture and rebuilt it as an 11-body assembly with dimensioned drawings. Static FEA gave 0.878 mm deflection (computed) against a 1.63 mm hand estimate. Peak stresses are mesh-sensitive, so I don't quote them as design stresses.
-- **Robotic golf swing test rig (SIUE capstone, team of four):** I did the CAD and structural analysis in Autodesk Inventor and programmed the Arduino/C++ stepper state machine. Three prototypes raised the reported distance from 20 to 75 yd (18 to 69 m). The distances came from different setups, so they are not a like-for-like gain, and trigger positioning is open-loop.
-- **Aluminum stage truss (SIUE research):** recreated the CAD of a 520 mm 6061-T6 truss and checked the FEA by hand. My hand calculations of 40.7-42.5 MPa matched the 42.0 MPa FEA chord stress (both computed). The 100.6 MPa joint peak is mesh-dependent, and there is no load rating.
+- **Robotic golf swing test rig (SIUE capstone, team of four):** my own work was the CAD and structural analysis in Autodesk Inventor, the bills of materials, the Arduino/C++ motor code, the wiring, fabrication, prototyping and testing. I coordinated local welding. Three prototypes raised the reported distance from 20 to 75 yd (18 to 69 m). The distances came from different setups, so they are not a like-for-like gain, and trigger positioning is open-loop.
+- **Aluminum stage truss (SIUE research co-op):** recreated the CAD of a 520 mm 6061-T6 truss and checked the FEA by hand. My hand calculations of 40.7-42.5 MPa matched the 42.0 MPa FEA chord stress (both computed). The 100.6 MPa joint peak is mesh-dependent, and there is no load rating.
 
-## Code on GitHub
+## Projects on GitHub
 
-- **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Firmware flashed to the ESP32; the ESP32 and both sensors are wired on a breadboard. 64 automated tests pass.
-  - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. The app rejected 6% of detected beats, against 45% in a 2026-12-04 session with the library beat detector; those are separate sessions at different paces, and the sensor settings changed along with the detector. Cyclic sighing and power breathing were also recorded, one session each.
+- **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Working breadboard prototype, 64 automated tests, and a SolidWorks model with two drawing sheets, built by script from nominal dimensions.
+  - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. My own beat detector and a steadier setup cut rejected beats from 45% (2026-12-04) to 6%; those are two sessions at different paces, with different sensor settings. Cyclic sighing and power breathing were also recorded, one session each.
   - *Limit:* one person, one session per method. The belt rate has not been checked against manual counts, and the heart-rate swing not against a chest strap or ECG. Not a medical device.
 - **[Solar + storage concept design](https://github.com/AndresDelascio/solar-bess-conceptual-design)** (Python, pvlib; AutoCAD, Civil 3D and PVsyst on trial licences): sizing, three A1 sheets (site plan and lidar-based grading plan in Civil 3D, single-line diagram in AutoCAD), load flow and short circuit by hand, an energy model, and seven Blender renders built from the design data. 12 automated tests run on every push.
   - *Result:* 42,773 MWh/yr is modelled; the same plant rebuilt in PVsyst gives 1.3% to 5.9% less.
@@ -37,9 +36,9 @@ These are in my portfolio, not in a public repo.
   - *Result:* on 369 hand-labelled kicks it finds 367 and calls 338 outcomes exactly right (92%) after one setup click.
   - *Limit:* 27 of the 29 videos were used in tuning, so this is not independent accuracy; on the two videos kept out of tuning it found 25 of 25 kicks and called 22 outcomes right, a small sample. Speed has no radar check.
   - 953 automated tests; five other coaches use it. The repo is a write-up; the source is private.
-- **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): two battery-powered pods to time a soccer sprint and run reaction drills.
-  - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator. First hardware test (2026-12-11): an 8×8 LED panel ran the colour and arrow drills on an ESP32 dev board.
-  - *Limit:* firmware edits made after the simulator run have not been re-tested. The hardware test covers the lights only: no beam, no sensors, no timing. The two pods are not built yet, so every timing number is simulated or calculated, not measured.
+- **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): a design for two battery-powered pods that time a soccer sprint and run reaction drills. Not built yet.
+  - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator. First hardware test (2026-12-11): an 8×8 LED panel on an ESP32 dev board ran the colour drill correctly and drew the arrow drill mirrored; the fix is not re-tested yet.
+  - *Limit:* firmware edits made after the simulator run have not been re-tested. The hardware test covers the lights only: no beam, no sensors, no timing. Every timing number is simulated or calculated, not measured.
 
 Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10; Reaction Pods: 2026-12-14); each repo's README is the source.
 
