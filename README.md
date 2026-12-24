@@ -14,7 +14,7 @@ Mechanical Engineering Graduate in Milton, Ontario. I design in SOLIDWORKS, chec
 **How I work:**
 
 - I set the requirements, the test plan and the acceptance checks first.
-- Every change is tested before it goes in.
+- Each README says what was tested and what was not.
 - Each project says what was measured, what was computed and what is only estimated; the counts and limits are in each repo's README.
 
 ## Mechanical work
@@ -42,7 +42,7 @@ These are in my portfolio, not in a public repo.
   - *Result:* 42,773 MWh/yr is modelled; the same plant rebuilt in PVsyst gives 1.3% to 5.9% less.
   - *Limit:* a personal study nobody else has reviewed; concept only, not a buildable design.
 - **[Breathing Biofeedback Trainer](https://github.com/AndresDelascio/breathing-biofeedback-trainer)** (ESP32, C++, Python): paces breathing and shows breathing rate and heart-rate swing per breath. Firmware flashed to the ESP32; the ESP32 and both sensors are wired on a breadboard. 64 automated tests pass.
-  - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. Replacing the library beat detector with my own in the firmware cut rejected beats from 45% to 6%. Cyclic sighing and power breathing were also recorded, one session each.
+  - *Result:* in a 5-minute session on myself (2026-12-09), the breathing rate measured by the belly sensor had a median of 5.4 breaths/min against the 5.5/min guide, and the heart-rate swing per breath a median of 27 bpm. The app rejected 6% of detected beats, against 45% in a 2026-12-04 session with the library beat detector; those are separate sessions at different paces, and the sensor settings changed along with the detector. Cyclic sighing and power breathing were also recorded, one session each.
   - *Limit:* one person, one session per method. The belt rate has not been checked against manual counts, and the heart-rate swing not against a chest strap or ECG. Not a medical device.
 - **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): two battery-powered pods to time a soccer sprint and run reaction drills.
   - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator. First hardware test (2026-12-11): an 8×8 LED panel ran the colour and arrow drills on an ESP32 dev board.
