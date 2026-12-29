@@ -36,11 +36,13 @@ These are in my portfolio, not in a public repo.
   - *Result:* on 369 hand-labelled kicks it finds 367 and calls 338 outcomes exactly right (92%) after one setup click.
   - *Limit:* 27 of the 29 videos were used in tuning, so this is not independent accuracy; on the two videos kept out of tuning it found 25 of 25 kicks and called 22 outcomes right, a small sample. Speed has no radar check.
   - 953 automated tests; five other coaches use it. The repo is a write-up; the source is private.
-- **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32-C3, C++): a design for two battery-powered pods that time a soccer sprint and run reaction drills. Not built yet.
-  - *Result:* the first pod's firmware passed 8 of 8 serial tests in the Wokwi simulator. First hardware test (2026-12-11): an 8×8 LED panel on an ESP32 dev board ran the colour drill correctly and drew the arrow drill mirrored; the fix is not re-tested yet.
-  - *Limit:* firmware edits made after the simulator run have not been re-tested. The hardware test covers the lights only: no beam, no sensors, no timing. Every timing number is simulated or calculated, not measured.
+- **[Reaction Pods](https://github.com/AndresDelascio/reaction-pods)** (ESP32, C++): a light panel on a stand that runs six random drill programs for soccer, changed with one button. It is the first piece of a two-pod sprint timing gate, which is designed and simulated but not built. [6-page portfolio (PDF)](https://github.com/AndresDelascio/reaction-pods/blob/main/docs/reaction-pods-portfolio.pdf).
+  - *Result:* used in ball drills at a training facility (2026-12-28). On video the panel held its cue timing: 3.000 s average over 42 cues set to 3 s. The sprint pod's firmware passed 8 of 8 serial tests in the Wokwi simulator.
+  - *Limit:* the panel shows cues and does not sense the player. No sprint or reaction time has been measured, and the infrared beam has not been built.
 
-Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10; Reaction Pods: 2026-12-14); each repo's README is the source.
+  <img src="assets/reaction-pods-one-rep.jpg" width="560" alt="Four frames of one repetition: pass, check the shoulder, receive, touch, with the lit panel on a stand behind">
+
+Status and test counts as of 2026-12-09 (Breathing Biofeedback Trainer: 2026-12-10; Reaction Pods: 2026-12-29); each repo's README is the source.
 
 ### Side studies (AI tooling, not engineering work)
 
